@@ -31,14 +31,23 @@
       "title": "请杯咖啡",
       "url": "https://afdian.com/a/komoridev",
       "icon": "link-simple"
+    },
+    {
+      "title": "排行榜",
+      "url": "https://kovela.komoridevs.icu/rank",
+      "icon": "align-left"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -46,10 +55,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -57,10 +70,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -68,10 +85,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -79,10 +100,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -90,10 +115,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -101,10 +130,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -112,10 +145,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -123,10 +160,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -134,10 +175,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -145,10 +190,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -156,10 +205,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -167,10 +220,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -178,10 +235,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -189,10 +250,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -200,10 +265,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.projectile.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.projectile.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增 Kovela 排行榜。点击左上角的皇冠，看看自己在同型号设备和全部设备上的排名。查看榜单时游戏会自动暂停，回来可以接着玩。\n- 💾 没带手机也能玩，成绩会先保存在本机。打开手机上 AstroBox 的 Kovela 排行榜，再在游戏榜单里点「同步成绩」，更新前的最高分也能一起同步。\n- ⚡️ 小球绕环、抛出和接环时更流畅，减少了画面卡顿后小球突然跳到另一边的情况。"
+        },
         {
           "version": "1.0.0",
           "content": "- 🎉 初次见面"
@@ -211,5 +280,14 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "Kovela"
+        }
+      ]
+    }
+  }
 }
